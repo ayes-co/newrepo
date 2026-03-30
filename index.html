@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neon Stopwatch</title>
+<style>body {
+  margin: 0;
+  padding: 0;
+  background: black;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.container {
+  text-align: center;
+}
+
+/* Time Display */
+h1 {
+  font-size: 80px;
+  color: #3300ff;
+  text-shadow: 
+    0 0 15px #00b3ff,
+    0 0 20cap #00f7ff,
+    0 0 40px #00f7ff;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 30px;
+}
+
+button {
+  background: transparent;
+  border: 2px solid #05edf5;
+  color: #0059ff;
+  padding: 12px 25px;
+  margin: 10px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00ffeee3;
+  color: black;
+  box-shadow: 0 0 10px #00f7ff;
+}</style>
+</head>
+<body>
+    <div class="container">
+     <h1><center>Stop Watch</center></h1><br><br>
+
+
+
+    <h1 id="time">00:00:00</h1>
+
+    <div class="buttons">
+      <button onclick="start()">Start</button>
+      <button onclick="stop()">Stop</button>
+      <button onclick="reset()">Reset</button>
+    </div>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
